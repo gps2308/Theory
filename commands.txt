@@ -1,0 +1,5 @@
+docker build -t hello-web-app .
+docker run -d -p 8080:80 --name mywebapp hello-web-app
+docker ps
+docker logs mywebapp
+docker exec -it mywebapp bash
